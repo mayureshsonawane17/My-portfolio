@@ -48,6 +48,31 @@ a {
   color: var(--bg);
 }
 
+/* Static portfolio: all motion is disabled. */
+*,
+*::before,
+*::after {
+  scroll-behavior: auto !important;
+  animation: none !important;
+  animation-duration: 0ms !important;
+  transition: none !important;
+}
+
+.hero-copy > * {
+  opacity: 1;
+  filter: none;
+  transform: none;
+}
+
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+.cursor {
+  display: none;
+}
+
 
 /* =========================================
    HEADER
