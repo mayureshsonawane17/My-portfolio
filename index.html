@@ -1,268 +1,312 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Sets the text encoding so punctuation and symbols display correctly. -->
   <meta charset="UTF-8">
+  <!-- Makes the layout use the device width on phones and tablets. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta name="description" content="The personal portfolio of Mayuresh Sonawane — creative developer, game developer and builder.">
-
-  <meta name="theme-color" content="#10110e">
-
-  <meta property="og:title" content="Mayuresh Sonawane — Creative Portfolio">
-  <meta property="og:description" content="I build things that bring ideas to life.">
+  <!-- Summarizes the portfolio for search results and browser previews. -->
+  <meta name="description" content="Mayuresh Sonawane is a first-year Computer Science and Engineering (AI/ML) student at Newton School of Technology in Bengaluru.">
+  <!-- Sets the browser toolbar color on supported mobile browsers. -->
+  <meta name="theme-color" content="#101d18">
+  <!-- Provides the title shown when this page is shared on social platforms. -->
+  <meta property="og:title" content="Mayuresh Sonawane — Portfolio">
+  <!-- Provides the preview description used by social platforms. -->
+  <meta property="og:description" content="A first-year CSE (AI/ML) student learning through projects, hackathons, and open source.">
+  <!-- Identifies this page as a website in social previews. -->
   <meta property="og:type" content="website">
 
-  <title>Mayuresh Sonawane — Creative Portfolio</title>
+  <!-- Sets the text displayed in the browser tab. -->
+  <title>Mayuresh Sonawane — Portfolio</title>
 
+  <!-- Opens early connections to Google Fonts so the requested typefaces load faster. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
+  <!-- Loads the decorative heading font and readable body font used by the design. -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Connects this page to its stylesheet, where layout and colors are defined. -->
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-  <!-- HEADER -->
+  <!-- The header groups the site brand and links to sections farther down the page. -->
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Mayuresh Sonawane home">
-      MS<span>.</span>
-    </a>
+    <!-- Clicking the initials takes visitors back to the top of the page. -->
+    <a class="brand" href="#home" aria-label="Mayuresh Sonawane home">MS<span>.</span></a>
 
+    <!-- The navigation landmark helps visitors jump directly to key sections. -->
     <nav aria-label="Main navigation">
+      <!-- Each link's #target matches the id of its corresponding section. -->
       <a href="#about">About</a>
-      <a href="#skills">What I do</a>
+      <a href="#skills">Skills</a>
       <a href="#projects">Projects</a>
-      <a class="nav-contact" href="#contact">
-        Say hello <span aria-hidden="true">↗</span>
-      </a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">Resume</a>
+      <!-- This call-to-action takes visitors to the contact details. -->
+      <a class="nav-contact" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section class="hero" id="home">
-
+    <!-- The main landmark contains the portfolio content; this is its introductory hero section. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <!-- This wrapper groups the hero text so CSS can position it as one unit. -->
       <div class="hero-copy">
-
-        <p class="eyebrow">
-          <span class="status-dot"></span>
-          Student · Creative Developer
-        </p>
-
-        <h1>
-          Making<br>
-          space for<br>
-          <span>what’s next.</span>
-        </h1>
-
+        <!-- The eyebrow labels Mayuresh's current study area and location. -->
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> CSE (AI/ML) Student · Bengaluru, India</p>
+        <!-- This is the page's primary heading; br elements control its visual line breaks. -->
+        <h1 id="hero-title">Making<br>space for<br><span>what’s next.</span></h1>
+        <!-- A short introduction gives visitors context before they explore further. -->
         <p class="hero-intro">
-          I’m Mayuresh — a curious mind making games,
-          building digital experiences, figuring things out,
-          and enjoying the chaos along the way.
+          I’m Mayuresh, a first-year student at Newton School of Technology,
+          building my foundations in programming and software development.
         </p>
-
-        <a class="text-link" href="#projects">
-          Explore my work <span aria-hidden="true">↓</span>
-        </a>
-
+        <!-- This in-page link scrolls directly to the project cards. -->
+        <a class="text-link" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
       </div>
 
-      <!-- ORB ARTWORK -->
+      <!-- Decorative CSS artwork; it does not convey information needed to use the page. -->
       <div class="orb-scene" aria-hidden="true">
-
+        <!-- These empty elements are styled as orbital rings and a glowing sphere in CSS. -->
         <div class="orbit orbit-one"></div>
         <div class="orbit orbit-two"></div>
-
         <div class="orb"></div>
-
-        <span class="orb-caption">
-          A LITTLE<br>
-          IMAGINATION<br>
-          GOES A LONG WAY
-        </span>
-
+        <span class="orb-caption">A LITTLE<br>IMAGINATION<br>GOES A LONG WAY</span>
       </div>
 
       <div class="hero-bottom">
+        <!-- Small footer-like details provide the portfolio year, scroll link, and location. -->
         <span>PORTFOLIO / 2026</span>
-
-        <a href="#about">
-          SCROLL TO EXPLORE ↓
-        </a>
-
-        <span>INDIA · IN</span>
+        <a href="#about">SCROLL TO EXPLORE ↓</a>
+        <span>BENGALURU · IN</span>
       </div>
-
     </section>
 
-
-    <!-- ABOUT -->
-    <section class="about section-wrap" id="about">
-
-      <div class="section-label">
-        <span>01</span> A LITTLE ABOUT ME
-      </div>
-
+    <!-- This section introduces Mayuresh and lists his current education. -->
+    <section class="about section-wrap" id="about" aria-labelledby="about-title">
+      <!-- Section labels provide visual numbering and a short description. -->
+      <div class="section-label"><span>01</span> A LITTLE ABOUT ME</div>
+      <!-- The copy wrapper groups the heading, biography, interests, and education. -->
       <div class="about-copy">
-
-        <h2>
-          Simple person.<br>
-          <span>Chaotic life.</span>
-        </h2>
-
+        <h2 id="about-title">Curious by nature.<br><span>Building with purpose.</span></h2>
         <p>
-          I am a simple person with a chaotic life.
-          I like learning by making things, exploring new
-          ideas, experimenting with technology, and seeing
-          where a little curiosity can lead.
+          I’m a first-year Computer Science and Engineering (AI/ML) student at
+          Newton School of Technology, Bengaluru. I’m building a foundation in
+          Python, HTML, and CSS, and enjoy learning through practical projects,
+          hackathons, open-source communities, and collaboration.
         </p>
-
+        <p>
+          I’m interested in software development, artificial intelligence, web
+          technologies, and game development.
+        </p>
+        <div class="education">
+          <!-- These lines identify the education subsection and degree details. -->
+          <p class="eyebrow">EDUCATION</p>
+          <h3>Newton School of Technology</h3>
+          <p>B.Tech — Computer Science and Engineering (AI/ML)</p>
+          <p>First-year undergraduate student · Bengaluru, India</p>
+        </div>
       </div>
-
-      <div class="about-stamp" aria-hidden="true">
-        STAY<br>CURIOUS
-        <span>✳</span>
-      </div>
-
+      <div class="about-stamp" aria-hidden="true">STAY<br>CURIOUS<span>✳</span></div>
     </section>
 
-
-    <!-- SKILLS -->
-    <section class="skills section-wrap" id="skills">
-
-      <div class="section-label">
-        <span>02</span> THINGS I’M INTO
-      </div>
-
+    <!-- This section lists only the technologies and experience levels provided. -->
+    <section class="skills section-wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-label"><span>02</span> WHAT I’M LEARNING</div>
       <div class="skills-content">
-
-        <h2>
-          Learning by<br>
-          <span>making.</span>
-        </h2>
-
+        <div>
+          <h2 id="skills-title">Learning by<br><span>making.</span></h2>
+          <p class="section-intro">Tools and technologies I’m building experience with.</p>
+        </div>
+        <!-- A list keeps each skill and its self-described level grouped together. -->
         <ul class="skill-list">
-
-          <li><span>01</span> Game development</li>
-          <li><span>02</span> 2D game design</li>
-          <li><span>03</span> Creative development</li>
-          <li><span>04</span> Problem-solving</li>
-
+          <li><span>01</span><span>Python</span><span class="skill-level">Basic</span></li>
+          <li><span>02</span><span>HTML5</span><span class="skill-level">Basic</span></li>
+          <li><span>03</span><span>CSS3</span><span class="skill-level">Basic</span></li>
+          <li><span>04</span><span>Git</span><span class="skill-level">Familiar</span></li>
+          <li><span>05</span><span>GitHub</span><span class="skill-level">Familiar</span></li>
         </ul>
-
       </div>
-
     </section>
 
-
-    <!-- PROJECTS -->
-    <section class="projects section-wrap" id="projects">
-
-      <div class="section-label">
-        <span>03</span> SELECTED PROJECT
+    <!-- Each project card links to its source repository; summaries avoid unverified features. -->
+    <section class="projects section-wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-label"><span>03</span> SELECTED PROJECTS</div>
+      <div class="projects-heading">
+        <h2 id="projects-title">Things I’ve<br><span>been building.</span></h2>
+        <p class="section-intro">A few projects from my learning journey.</p>
       </div>
 
-      <article class="project-card">
+      <!-- CSS Grid arranges these three cards in columns on wide screens. -->
+      <div class="project-grid">
+        <article class="project-card">
+          <!-- Decorative artwork is hidden from screen readers because the project title follows. -->
+          <div class="project-art project-art-ashen" aria-hidden="true">
+            <div class="project-moon"></div>
+            <div class="project-horizon"></div>
+            <span class="project-art-label">A WORLD<br>WAITING</span>
+            <span class="project-index">PROJECT 001</span>
+          </div>
+          <div class="project-info">
+            <p class="eyebrow">GAME PROJECT</p>
+            <h3>Ashen Vale<span class="lime-dot">.</span></h3>
+            <p>An action-game project. Visit the repository for its current details.</p>
+            <!-- Opens the project's GitHub repository in a separate, secure tab. -->
+            <a class="project-link" href="https://github.com/mayureshsonawane17/Ashen-vale-" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
 
-        <div class="project-art" aria-hidden="true">
+        <article class="project-card">
+          <!-- This CSS-only background distinguishes the second project card. -->
+          <div class="project-art project-art-attend" aria-hidden="true">
+            <span class="project-art-label">PROJECT<br>002</span>
+            <span class="project-index">ATTEND-WISE</span>
+          </div>
+          <div class="project-info">
+            <p class="eyebrow">PERSONAL PROJECT</p>
+            <h3>Attend-Wise<span class="lime-dot">.</span></h3>
+            <p>A project to calculate attendance. Visit the repository for its current details.</p>
+            <!-- Opens the Attend-Wise repository in a separate, secure tab. -->
+            <a class="project-link" href="https://github.com/mayureshsonawane17/attend-wise" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
 
-          <div class="project-moon"></div>
+        <article class="project-card">
+          <!-- This CSS-only background distinguishes the third project card. -->
+          <div class="project-art project-art-portfolio" aria-hidden="true">
+            <span class="project-art-label">PROJECT<br>003</span>
+            <span class="project-index">PERSONAL SITE</span>
+          </div>
+          <div class="project-info">
+            <p class="eyebrow">PERSONAL PROJECT</p>
+            <h3>Mayuresh-Sonawane<span class="lime-dot">.</span></h3>
+            <p>A personal portfolio repository. Visit GitHub for its current details.</p>
+            <!-- Opens the personal portfolio repository in a separate, secure tab. -->
+            <a class="project-link" href="https://github.com/mayureshsonawane17/Mayuresh-Sonawane" target="_blank" rel="noopener noreferrer">
+              View on GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
 
-          <div class="project-horizon"></div>
+    <!-- This section presents organising roles and community contributions. -->
+    <section class="experience section-wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-label"><span>04</span> LEADERSHIP & COMMUNITY</div>
+      <div class="experience-heading">
+        <h2 id="experience-title">Making things<br><span>happen together.</span></h2>
+        <p class="section-intro">Organising, contributing, and learning alongside others.</p>
+      </div>
 
-          <span class="project-art-label">
-            A WORLD<br>
-            WAITING
-          </span>
+      <!-- Each article describes one event or open-source experience. -->
+      <div class="experience-grid">
+        <article class="experience-card">
+          <p class="eyebrow">ORGANISING COMMITTEE</p>
+          <h3>HackBriven Hackathon</h3>
+          <p>Organising Committee member.</p>
+        </article>
+        <article class="experience-card">
+          <p class="eyebrow">ORGANISING COMMITTEE</p>
+          <h3>GoForGold Winter Camp 2026</h3>
+          <p>Contributed to operations, hospitality, marketing, and multiple organising teams.</p>
+        </article>
+        <article class="experience-card">
+          <p class="eyebrow">EVENT ORGANISATION</p>
+          <h3>Hacktoberfest</h3>
+          <p>Involved in organising activities.</p>
+        </article>
+        <article class="experience-card">
+          <p class="eyebrow">OPEN SOURCE</p>
+          <h3>SWOC Season 7</h3>
+          <p>Open-source contributor.</p>
+        </article>
+      </div>
+    </section>
 
-          <span class="project-index">
-            PROJECT 001
-          </span>
+    <!-- This list records hackathon participation without claiming awards or placements. -->
+    <section class="achievements section-wrap" id="achievements" aria-labelledby="achievements-title">
+      <div class="section-label"><span>05</span> HACKATHON PARTICIPATION</div>
+      <div class="achievements-content">
+        <h2 id="achievements-title">Learning through<br><span>the challenge.</span></h2>
+        <ul class="achievement-list">
+          <li><span aria-hidden="true">↗</span> Smart India Hackathon</li>
+          <li><span aria-hidden="true">↗</span> Hack Club Hackathon — participated in a team that built a game</li>
+          <li><span aria-hidden="true">↗</span> Additional hackathon participation</li>
+        </ul>
+      </div>
+    </section>
 
-        </div>
-
-        <div class="project-info">
-
-          <p class="eyebrow">2D ACTION ADVENTURE GAME</p>
-
-          <h2>
-            Ashen-vale<span class="lime-dot">.</span>
-          </h2>
-
+    <!-- The resume section links to the PDF path that will work after the file is added. -->
+    <section class="resume section-wrap" id="resume" aria-labelledby="resume-title">
+      <div class="section-label"><span>06</span> TAKE A CLOSER LOOK</div>
+      <div class="resume-layout">
+        <div class="resume-copy">
+          <p class="eyebrow">EXPERIENCE · EDUCATION · PROJECTS</p>
+          <h2 id="resume-title">My Resume<span class="lime-dot">.</span></h2>
           <p>
-            An original 2D action-adventure game built around
-            an unfolding story, challenging boss battles,
-            magical abilities, and a world waiting to be explored.
+            Explore my education, projects, skills, and community experience in
+            one place. The PDF will be available here once it has been added.
           </p>
-
-          <span class="project-tag">
-            GAME DEVELOPMENT
-          </span>
-
+          <!-- Both buttons use the same PDF: one opens it, and one requests a download. -->
+          <div class="resume-actions">
+            <a class="button button-primary" href="assets/Mayuresh_Sonawane_Resume.pdf" target="_blank" rel="noopener noreferrer">
+              View Resume <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-outline" href="assets/Mayuresh_Sonawane_Resume.pdf" download>
+              Download Resume PDF <span aria-hidden="true">↓</span>
+            </a>
+          </div>
         </div>
 
-      </article>
-
+        <!-- This CSS-drawn mock page is only a placeholder, not a generated resume. -->
+        <div class="resume-preview" role="img" aria-label="Resume document preview placeholder; add the PDF to the assets folder to make the resume available.">
+          <div class="resume-paper">
+            <div class="resume-paper-brand">MS<span>.</span></div>
+            <span class="resume-paper-line resume-paper-line-title"></span>
+            <span class="resume-paper-line resume-paper-line-short"></span>
+            <span class="resume-paper-rule"></span>
+            <span class="resume-paper-heading"></span>
+            <span class="resume-paper-line"></span>
+            <span class="resume-paper-line"></span>
+            <span class="resume-paper-line resume-paper-line-short"></span>
+            <span class="resume-paper-heading"></span>
+            <span class="resume-paper-line"></span>
+            <span class="resume-paper-line resume-paper-line-short"></span>
+            <span class="resume-placeholder-label">PDF PREVIEW<br>COMING SOON</span>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- CONTACT -->
-    <section class="contact section-wrap" id="contact">
-
-      <div class="section-label">
-        <span>04</span> YOUR TURN
-      </div>
-
+    <!-- This section makes the email address and social profiles directly reachable. -->
+    <section class="contact section-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="section-label"><span>07</span> YOUR TURN</div>
       <div class="contact-content">
-
-        <p class="eyebrow">
-          Have an idea or just want to chat?
-        </p>
-
-        <h2>
-          Let’s make<br>
-          <span>something cool.</span>
-        </h2>
-
-        <a
-          class="contact-link"
-          href="mailto:your-email@example.com"
-        >
-          Email me
-          <span aria-hidden="true">↗</span>
+        <p class="eyebrow">BASED IN BENGALURU, INDIA</p>
+        <h2 id="contact-title">Let’s make<br><span>something cool.</span></h2>
+        <!-- The mailto URL opens the visitor's default email application. -->
+        <a class="contact-link" href="mailto:mayureshsonawane668@gmail.com">
+          mayureshsonawane668@gmail.com <span aria-hidden="true">↗</span>
         </a>
-
+        <!-- External profile links open separately and have full accessible names. -->
+        <div class="social-links">
+          <a href="https://github.com/mayureshsonawane17" target="_blank" rel="noopener noreferrer" aria-label="Mayuresh Sonawane on GitHub">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/mayuresh-sonawane-/" target="_blank" rel="noopener noreferrer" aria-label="Mayuresh Sonawane on LinkedIn">LinkedIn ↗</a>
+        </div>
       </div>
-
-      <div class="contact-spark" aria-hidden="true">
-        ✳
-      </div>
-
+      <div class="contact-spark" aria-hidden="true">✳</div>
     </section>
-
   </main>
 
-
-  <!-- FOOTER -->
+  <!-- The footer repeats the home link and adds a short attribution. -->
   <footer class="site-footer">
-
-    <a class="brand" href="#home">
-      MS<span>.</span>
-    </a>
-
-    <p>
-      Made with curiosity by Mayuresh Sonawane.
-    </p>
-
-    <a href="#home">
-      BACK TO TOP ↑
-    </a>
-
+    <a class="brand" href="#home" aria-label="Back to Mayuresh Sonawane home">MS<span>.</span></a>
+    <p>Made with curiosity by Mayuresh Sonawane.</p>
+    <a href="#home">BACK TO TOP ↑</a>
   </footer>
-
-
 </body>
 </html>
